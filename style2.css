@@ -1,0 +1,70 @@
+.Nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;  /* assicura la navbar sopra */
+    
+    display: flex;
+    background-color: white;
+    height: 60px; /* serve per una dimensione fissa*/
+    align-items: center;
+}
+
+.Nav ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Sezione laterale */
+.Nav-side{
+    flex: 0 0 20px;
+}
+
+/* Sezione centrale */
+.Nav-center{
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Hamburger */
+.hamburger{
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.Img-hero{
+    width: 250px; /* serve per impostare la larghezza*/
+    max-width: 250px;
+    height: 350px; /* Mantiene le proporzioni giuste*/
+    border-radius: 15px; 
+    object-fit: cover; /* evita che l'immagine si schiaccia*/
+    margin-bottom: 15px;
+    border: 2px solid #333;
+}
+
+.hero-section{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 100px 0;
+}
+
+body,html{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+@media (max-width: 600px) {
+    .Img-hero{
+        width: 150px; /*Rimpiccilisco le immagini per nopn occupoare troppo spazio*/
+        height: 150px;
+    }
+}
